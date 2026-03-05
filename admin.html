@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login • WORLD BEST LOGISTICS</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="logo-icon">▣</span>
+        <span class="logo-text">WORLD BEST LOGISTICS</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="track.html">Track</a>
+        <a href="admin.html" class="active">Admin</a>
+        <a href="dashboard.html" class="btn btn-sm">Create Shipment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container pad-top">
+    <h1 class="page-title">Admin access</h1>
+    <form id="loginForm" class="glass auth-form">
+      <div class="form-row">
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Enter username" required />
+      </div>
+      <div class="form-row">
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter password" required />
+      </div>
+      <button class="btn btn-primary" type="submit">Login</button>
+      <p class="muted small">Use Username: admin • Password: 1234</p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand small"><span class="logo-icon">▣</span> WORLD BEST LOGISTICS</div>
+      <div class="muted">© <span id="year"></span> WORLD BEST LOGISTICS WORLD WIDE</div>
+    </div>
+  </footer>
+
+  <script src="database.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

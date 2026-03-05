@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WORLD BEST LOGISTICS WORLD WIDE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="World Best Logistics World Wide - Track your shipment live. Reliable global freight and parcel delivery services." />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="logo-icon">▣</span>
+        <span class="logo-text">WORLD BEST LOGISTICS</span>
+      </div>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="track.html">Track</a>
+        <a href="admin.html">Admin</a>
+        <a href="dashboard.html" class="btn btn-sm">Create Shipment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="container hero-inner">
+        <h1>Delivering the world. On time. Every time.</h1>
+        <p class="subtitle">Live package tracking, global coverage, and premium logistics solutions you can trust.</p>
+        <form class="track-form glass" action="track.html" method="get">
+          <input type="text" name="code" id="homeTrackCode" placeholder="Enter tracking code" required>
+          <button type="submit" class="btn btn-primary">Track Package</button>
+        </form>
+        <div class="hero-stats">
+          <div class="stat glass">
+            <div class="stat-value" id="statCountries">190+</div>
+            <div class="stat-label">Countries Served</div>
+          </div>
+          <div class="stat glass">
+            <div class="stat-value" id="statOnTime">99.2%</div>
+            <div class="stat-label">On‑time Delivery</div>
+          </div>
+          <div class="stat glass">
+            <div class="stat-value" id="statParcels">2M+</div>
+            <div class="stat-label">Parcels Tracked</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <h2 class="section-title">Why choose us</h2>
+      <div class="grid-3">
+        <div class="card glass">
+          <div class="card-icon">🚚</div>
+          <h3>Express Freight</h3>
+          <p>Door‑to‑door express shipping with global customs expertise.</p>
+        </div>
+        <div class="card glass">
+          <div class="card-icon">🛰️</div>
+          <h3>Live Tracking</h3>
+          <p>Real‑time shipment monitoring from pick‑up to final delivery.</p>
+        </div>
+        <div class="card glass">
+          <div class="card-icon">🔒</div>
+          <h3>Secure & Reliable</h3>
+          <p>Priority handling, insured carriage and proactive updates.</p>
+        </div>
+      </div>
+      <div class="cta-center">
+        <a class="btn btn-primary" href="track.html">Track a Shipment</a>
+        <a class="btn btn-outline" href="dashboard.html">Create Shipment</a>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="container strip-inner">
+        <h3>Need to ship today?</h3>
+        <p>Get started in minutes. Generate a tracking code and share it instantly.</p>
+        <a href="dashboard.html" class="btn btn-light">Open Dashboard</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand small"><span class="logo-icon">▣</span> WORLD BEST LOGISTICS</div>
+        <p class="muted">World‑class shipping and logistics solutions worldwide.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="track.html">Track</a>
+        <a href="admin.html">Admin</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+      <div class="muted">© <span id="year"></span> WORLD BEST LOGISTICS WORLD WIDE</div>
+    </div>
+  </footer>
+
+  <script src="database.js"></script>
+  <script src="script.js"></script>
+
+  <!-- Smartsupp Live Chat -->
+  <script type="text/javascript">
+  var _smartsupp = _smartsupp || {};
+  _smartsupp.key = '1ce9e567c47739c6ab4707d00319e3593653942f';
+  window.smartsupp||(function(d) {
+    var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
+    s=d.getElementsByTagName('script')[0];c=d.createElement('script');
+    c.type='text/javascript';c.charset='utf-8';c.async=true;
+    c.src='https://www.smartsuppchat.com/loader.js?';
+    s.parentNode.insertBefore(c,s);
+  })(document);
+  </script>
+</body>
+</html>

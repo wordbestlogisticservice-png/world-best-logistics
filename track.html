@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Shipment • WORLD BEST LOGISTICS</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="logo-icon">▣</span>
+        <span class="logo-text">WORLD BEST LOGISTICS</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="track.html" class="active">Track</a>
+        <a href="admin.html">Admin</a>
+        <a href="dashboard.html" class="btn btn-sm">Create Shipment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container pad-top">
+    <h1 class="page-title">Track your shipment</h1>
+    <form id="trackForm" class="glass track-page-form">
+      <input type="text" id="trackCode" placeholder="Enter tracking code" required />
+      <button type="submit" class="btn btn-primary">Search</button>
+    </form>
+
+    <div id="result" class="result-area"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand small"><span class="logo-icon">▣</span> WORLD BEST LOGISTICS</div>
+      <div class="muted">© <span id="year"></span> WORLD BEST LOGISTICS WORLD WIDE</div>
+    </div>
+  </footer>
+
+  <script src="database.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

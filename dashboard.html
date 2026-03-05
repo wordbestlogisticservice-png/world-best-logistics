@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard • WORLD BEST LOGISTICS</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="logo-icon">▣</span>
+        <span class="logo-text">WORLD BEST LOGISTICS</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="track.html">Track</a>
+        <a href="admin.html">Admin</a>
+        <a href="dashboard.html" class="active btn btn-sm">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container pad-top">
+    <h1 class="page-title">Shipment Creator</h1>
+    <p class="muted">Create new shipments and manage existing ones. Proof images are stored locally in your browser and displayed to customers via a temporary URL.</p>
+
+    <form id="shipmentForm" class="glass grid-2 form-grid" enctype="multipart/form-data">
+      <div class="form-row full">
+        <label for="trackingCode">Tracking Code</label>
+        <div class="inline">
+          <input id="trackingCode" type="text" placeholder="Auto-generated" readonly />
+          <button type="button" id="generateCode" class="btn btn-outline">Generate</button>
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="receiver">Receiver Name</label>
+        <input id="receiver" type="text" required placeholder="e.g., Jane Doe" />
+      </div>
+      <div class="form-row">
+        <label for="status">Shipment Status</label>
+        <select id="status" required>
+          <option value="Processing">Processing</option>
+          <option value="In Transit">In Transit</option>
+          <option value="At Customs">At Customs</option>
+          <option value="Out for Delivery">Out for Delivery</option>
+          <option value="Delivered">Delivered</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="current">Current Location</label>
+        <input id="current" type="text" required placeholder="e.g., Frankfurt Hub, DE" />
+      </div>
+      <div class="form-row">
+        <label for="destination">Destination</label>
+        <input id="destination" type="text" required placeholder="e.g., Austin, TX, USA" />
+      </div>
+      <div class="form-row full">
+        <label for="proof">Upload Proof Image</label>
+        <input id="proof" type="file" accept="image/*" />
+      </div>
+      <div class="form-row full">
+        <button class="btn btn-primary" type="submit">Create Shipment</button>
+      </div>
+    </form>
+
+    <section class="shipments-list glass">
+      <div class="list-head">
+        <h2>All Shipments</h2>
+        <div class="inline">
+          <button id="refreshList" class="btn btn-outline btn-sm">Refresh</button>
+          <button id="clearAll" class="btn btn-danger btn-sm">Clear All</button>
+        </div>
+      </div>
+      <div id="shipmentsTable" class="table"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand small"><span class="logo-icon">▣</span> WORLD BEST LOGISTICS</div>
+      <div class="muted">© <span id="year"></span> WORLD BEST LOGISTICS WORLD WIDE</div>
+    </div>
+  </footer>
+
+  <script src="database.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

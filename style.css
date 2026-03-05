@@ -1,0 +1,120 @@
+/* WORLD BEST LOGISTICS WORLD WIDE - Styles */
+:root{
+  --bg:#0b1220;
+  --bg2:#0f1a2f;
+  --card:rgba(255,255,255,0.08);
+  --glass:rgba(255,255,255,0.12);
+  --text:#e9eef5;
+  --muted:#b7c3d4;
+  --primary:#ffcc00; /* logistics yellow */
+  --primary-900:#8a6b00;
+  --accent:#36d1dc;
+  --danger:#ff4d4f;
+  --success:#2bd47d;
+  --shadow:0 10px 30px rgba(0,0,0,0.35);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue','Noto Sans',Arial,sans-serif;
+  color:var(--text);
+  background:
+    linear-gradient(180deg, rgba(9,15,28,0.85), rgba(9,15,28,0.95)),
+    url('https://images.unsplash.com/photo-1542228262-3d663b306a56?q=80&w=1980&auto=format&fit=crop');
+  background-size:cover; background-attachment:fixed; background-position:center;
+}
+
+.container{width:min(1100px,92%); margin:0 auto}
+
+/* Nav */
+.navbar{position:sticky; top:0; z-index:20; backdrop-filter:saturate(160%) blur(8px); background:rgba(10,15,25,0.55); border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-inner{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+.brand{font-weight:800; letter-spacing:.4px; display:flex; align-items:center; gap:10px}
+.brand .logo-icon{color:var(--primary)}
+.brand.small{font-size:14px}
+nav a{color:var(--text); text-decoration:none; margin-left:18px; opacity:.85}
+nav a:hover{opacity:1}
+nav a.active{color:var(--primary)}
+
+/* Hero */
+.hero{position:relative; min-height:72vh; display:grid; place-items:center; text-align:center}
+.hero .overlay{position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,9,16,0.45), rgba(5,9,16,0.9));}
+.hero-inner{position:relative; padding:80px 0}
+.hero h1{font-size:42px; margin:0 0 12px; font-weight:800}
+.subtitle{color:var(--muted); margin:0 auto 28px; max-width:780px}
+
+.hero-stats{display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:28px}
+.stat{padding:16px 22px; border-radius:14px; background:var(--card); border:1px solid rgba(255,255,255,0.08); box-shadow:var(--shadow)}
+.stat-value{font-size:26px; font-weight:800; color:var(--primary)}
+.stat-label{font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.12em}
+
+/* Forms & Buttons */
+.glass{background:var(--glass); border:1px solid rgba(255,255,255,0.12); border-radius:var(--radius); box-shadow:var(--shadow);}
+.track-form{display:flex; gap:12px; padding:12px; width:min(760px,92%); margin:0 auto}
+.track-page-form{display:flex; gap:12px; padding:12px; margin:10px 0 26px}
+input, select{width:100%; padding:14px 14px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.06); color:var(--text); outline:none}
+input::placeholder{color:#cbd5e1}
+button, .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; cursor:pointer; border:none; padding:12px 18px; border-radius:12px; font-weight:700; letter-spacing:.2px}
+.btn-sm{padding:8px 12px; font-size:14px}
+.btn-primary{background:linear-gradient(180deg, var(--primary), #ffb300); color:#2a2200}
+.btn-outline{background:transparent; color:var(--text); border:1px solid rgba(255,255,255,0.24)}
+.btn-danger{background:linear-gradient(180deg, #ff7875, #ff4d4f); color:white}
+.btn-light{background:white; color:#111}
+
+.features{padding:56px 0}
+.section-title{text-align:center; margin:0 0 18px; font-size:28px}
+.grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+.card{padding:22px}
+.card-icon{font-size:28px; margin-bottom:8px}
+.cta-center{display:flex; gap:12px; justify-content:center; margin-top:18px}
+
+.strip{background:linear-gradient(90deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02)); border-top:1px solid rgba(255,255,255,0.08); border-bottom:1px solid rgba(255,255,255,0.08);}
+.strip-inner{display:flex; align-items:center; justify-content:space-between; padding:26px 0}
+
+/* Pages */
+.pad-top{padding-top:26px}
+.page-title{margin:0 0 6px}
+.result-area{min-height:140px}
+
+.form-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; padding:16px}
+.form-row{display:flex; flex-direction:column; gap:8px}
+.form-row.full{grid-column:1 / -1}
+.inline{display:flex; gap:10px}
+.small{font-size:12px}
+.muted{color:var(--muted)}
+
+/* Table */
+.shipments-list{margin:28px 0; padding:0}
+.list-head{display:flex; align-items:center; justify-content:space-between; padding:16px 16px 0}
+.table{width:100%; overflow:auto; padding:12px 16px 18px}
+.table table{width:100%; border-collapse:separate; border-spacing:0 10px}
+.table th, .table td{padding:12px 14px; text-align:left}
+.table thead th{font-size:12px; text-transform:uppercase; letter-spacing:.12em; color:#c7d2fe}
+.row{background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:12px}
+.row td:first-child{border-top-left-radius:12px; border-bottom-left-radius:12px}
+.row td:last-child{border-top-right-radius:12px; border-bottom-right-radius:12px}
+.code{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; color:#ffe082; font-weight:700}
+.badge{padding:6px 10px; border-radius:999px; font-weight:700; font-size:12px; background:#1f2937}
+.badge.success{background:rgba(43,212,125,0.18); color:#9bffcc}
+.badge.warn{background:rgba(255,204,0,0.18); color:#ffe28a}
+
+/* Footer */
+.footer{margin-top:40px; padding:20px 0; border-top:1px solid rgba(255,255,255,0.08); background:rgba(10,15,25,0.45); backdrop-filter:saturate(140%) blur(6px)}
+.footer-inner{display:flex; align-items:center; justify-content:space-between; gap:12px}
+.footer-links a{color:var(--text); opacity:.8; text-decoration:none; margin-right:12px}
+.footer-links a:hover{opacity:1}
+
+/* Responsive */
+@media (max-width: 920px){
+  .grid-3{grid-template-columns:1fr 1fr}
+  .strip-inner{flex-direction:column; text-align:center; gap:12px}
+}
+@media (max-width: 680px){
+  .track-form{flex-direction:column}
+  .track-page-form{flex-direction:column}
+  .grid-3{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  nav a{margin-left:12px}
+}
